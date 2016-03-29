@@ -15,15 +15,17 @@ GQL | JSON | SQL
 
 #### Date values in GQL
 
-Date values must be encapsulated in single quotes.
+Date values can be represented as either LITERALS or STRINGS.
 
-For example: `var query = 'created_at:\'2016-03-01\'';`
+For example: `created_at:\'2016-03-01\'` and `create_at:2016-03-01` are equivalent and both are valid.
 
 #### Date values in the JSON API
 
 Date values are supported as values via the JSON API to the extent that Knex
 supports them. Issues around timezones, etc. should be handled however Knex
 requires them to be handled.
+
+Dates as strings can be converted to Date objects using [transformers](Transformers).
 
 ### Like comparisons
 
