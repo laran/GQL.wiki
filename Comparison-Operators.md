@@ -17,7 +17,7 @@ GQL | JSON | SQL
 
 Date values can be represented as either LITERALS or STRINGS.
 
-For example: `created_at:\'2016-03-01\'` and `create_at:2016-03-01` are equivalent and both are valid.
+For example: `created_at:\'2016-03-01\'` and `created_at:2016-03-01` are equivalent and both are valid.
 
 #### Date values in the JSON API
 
