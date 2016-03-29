@@ -44,7 +44,8 @@ Can be one of the following:
 - a **number** (integer or decimal)
 - a **literal**
 - - Any character string which follows these rules:
-- - Cannot contain any of these symbols: `,+[]` unless they are escaped
+- - Cannot contain any of these symbols: `,+` unless they are escaped
+- - Also cannot contain these symbols when inside an IN clause: `]` unless they are escaped
 - - Literals can be date values in any format provided that the special characters `,+[]` are properly escaped.
 - a **string** surrounded by single quotes
 - - Any character except a single quote
