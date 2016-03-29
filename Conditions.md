@@ -1,4 +1,4 @@
-Conditions are made up of a [Property](Properties), an [Operator](Operators) and
+Conditions are made up of a [Property](Properties), a [Comparison Operator](Comparison-Operators) and
 a [Value](GQL-Syntax#value). They're analogous to the elements of a SQL WHERE clause.
 
 For example:
